@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "990505462425",
+    "project_id": "bookshop-c30a2",
+    "storage_bucket": "bookshop-c30a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990505462425:android:dcec3ca9f15cb979c4e608",
+        "android_client_info": {
+          "package_name": "com.example.book_shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990505462425-ml6cvug19i1sl25942n2ehv9ibdntptc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOzF0S0W-keumfDHJEnWtOg4onyRrUti8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990505462425-ml6cvug19i1sl25942n2ehv9ibdntptc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
